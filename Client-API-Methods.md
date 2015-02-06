@@ -33,14 +33,11 @@ These API calls can be used by anyone with developer credentials.
 
 These API calls require developer and _merchant_ credentials.
 
-- **[new_payment](new_payment)**: Requests a special address to receive a Bitcoin payment that will be instantly converted to the designated currency.
+- **[new_payment](https://github.com/coincovemx/api-client/blob/master/lib/volabit/api/transactions.rb#L34)**: Requests a special address to receive a Bitcoin payment that will be instantly converted to the designated currency.
 
 ## Partner Methods
 
 These API calls require developer and _partner_ credentials.
 
-- **[create_user](new_user)**: Creates a new user account.
+- **[create_user](https://github.com/coincovemx/api-client/blob/master/lib/volabit/api/users.rb#L6)**: Creates a new user account.
 - **new_user**: Alias for `create_user`.
-
-[new_payment]: https://github.com/coincovemx/api-client/blob/master/lib/volabit/api/transactions.rb#L34
-[new_user]: https://github.com/coincovemx/api-client/blob/master/lib/volabit/api/users.rb#L6
