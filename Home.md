@@ -5,4 +5,7 @@ This library is provided to allow an easy integration of the Volabit services in
 Here is a list of available resources:
 
 * [Volabit API official documentation](https://coincovemx.github.io/).
-* List of the available methods on the client.
+* [Client methods to manage authorization](https://github.com/coincovemx/api-client/wiki/Client-Auth-Methods).
+* [Client methods to access the API resources](https://github.com/coincovemx/api-client/wiki/Client-API-Methods).
+
+If you find a bug, please fill an [issue](https://github.com/coincovemx/api-client/issues) or, even better, help us to fix it and send a pull request. :smiley_cat: 
