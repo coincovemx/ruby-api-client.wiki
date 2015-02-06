@@ -1,4 +1,4 @@
-This is a list of the available client methods to manage authorizations and access.
+This is a list of the client methods available to manage authorizations and access.
 
 ## [OAuth2](https://github.com/coincovemx/api-client/blob/master/lib/volabit/auth.rb)
 
