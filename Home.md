@@ -8,4 +8,4 @@ Here is a list of available resources:
 * [Client methods to manage authorization](https://github.com/coincovemx/api-client/wiki/Client-Auth-Methods).
 * [Client methods to access the API resources](https://github.com/coincovemx/api-client/wiki/Client-API-Methods).
 
-If you find a bug, please fill an [issue](https://github.com/coincovemx/api-client/issues) or, even better, help us by fixing it and sending a pull request. :smiley_cat: 
+If you find a bug, please fill an [issue](https://github.com/coincovemx/api-client/issues) or, even better, help us by fixing it and sending a pull request.
